@@ -1,0 +1,7 @@
+use batch;
+
+fn main() {
+    println!(turnstone_batch_header());
+    println!(turnstone_batch_record("10.0\t4.0\t0,0,1"));
+    println!(turnstone_batch_record("10.0\t4.0\t0,1,2"));
+}
