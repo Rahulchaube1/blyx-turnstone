@@ -1,0 +1,3 @@
+trace_id	checkpoints	width	size
+request-42	0,0,1	4.0	10.0
+request-42	0,1,2	4.0	10.0
